@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: #202a35;
+  background: #f3f6f9;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: #0057a8;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 7%;
+  background: white;
+  border-bottom: 1px solid #dce3e9;
+}
+
+header > a {
+  color: #002e5d;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+}
+
+nav a {
+  color: #002e5d;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover,
+footer a:hover {
+  text-decoration: underline;
+}
+
+main {
+  width: min(1000px, 90%);
+  margin: 2rem auto;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  padding: clamp(2rem, 6vw, 4rem);
+  border-radius: 14px;
+  color: white;
+  background: #002e5d;
+}
+
+.hero h1 {
+  margin: 0.3rem 0 1rem;
+  font-size: clamp(2.5rem, 7vw, 4rem);
+  line-height: 1.1;
+}
+
+.hero p {
+  color: #e0eaf4;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 5px;
+  color: #002e5d;
+  background: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.football-image svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  margin-top: 1.5rem;
+  padding: clamp(1.3rem, 4vw, 2rem);
+  border: 1px solid #dce3e9;
+  border-radius: 12px;
+  background: white;
+}
+
+.content h2 {
+  margin-top: 0;
+  color: #002e5d;
+  font-size: 1.8rem;
+}
+
+.content h3 {
+  margin-top: 1.7rem;
+  color: #174f83;
+}
+
+.content li {
+  margin-bottom: 0.45rem;
+}
+
+.embed iframe {
+  display: block;
+  width: 100%;
+  height: 550px;
+  border: 0;
+}
+
+.video {
+  aspect-ratio: 16 / 9;
+}
+
+.video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.2rem 7%;
+  background: #002e5d;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 650px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .embed iframe {
+    height: 450px;
+  }
+}
